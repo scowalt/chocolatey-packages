@@ -16,7 +16,7 @@
     "check:comments": "uv run --no-project --python 3.14 --with-requirements .comment-policy/requirements.txt python .comment-policy/check.py"
   },
   "devDependencies": {
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.4.5",
     "typescript": "6.0.3"
   }
 }
