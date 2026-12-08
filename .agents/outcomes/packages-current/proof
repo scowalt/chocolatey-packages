@@ -5,9 +5,9 @@ repo=scowalt/chocolatey-packages
 max_age_hours=36
 failures=()
 
-latest_run=$(gh run list --repo "$repo" --workflow update.yml --branch master --status completed --limit 1 \
-  --json conclusion,createdAt,url \
-  --jq 'if length == 0 then "none\t0\t-" else .[0] | "\(.conclusion)\t\(((now - (.createdAt | fromdateiso8601)) / 3600) | floor)\t\(.url)" end')
+latest_run=$(gh run list --repo "$repo" --workflow update.yml --branch master --limit 20 \
+  --json status,conclusion,createdAt,url \
+  --jq '[.[] | select(.status == "completed")] | if length == 0 then "none\t0\t-" else .[0] | "\(.conclusion)\t\(((now - (.createdAt | fromdateiso8601)) / 3600) | floor)\t\(.url)" end')
 IFS=$'\t' read -r conclusion age_hours url <<<"$latest_run"
 
 if [ "$conclusion" != success ]; then
