@@ -2,14 +2,14 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>depressurizer</id>
-    <version>5.3.0</version>
+    <version>5.3.0.20261209</version>
     <packageSourceUrl>https://github.com/scowalt/chocolatey-packages/tree/master/packages/depressurizer</packageSourceUrl>
     <owners>scowalt</owners>
 
     <title>Depressurizer</title>
     <authors>Depressurizer</authors>
     <projectUrl>https://github.com/Depressurizer/Depressurizer</projectUrl>
-    <iconUrl>https://cdn.rawgit.com/Depressurizer/Depressurizer/master/src/Depressurizer/depressurizer_icon.ico</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/scowalt/chocolatey-packages@master/icons/depressurizer.png</iconUrl>
     <licenseUrl>https://github.com/Depressurizer/Depressurizer/blob/master/LICENSE</licenseUrl>
     <requireLicenseAcceptance>true</requireLicenseAcceptance>
     <projectSourceUrl>https://github.com/Depressurizer/Depressurizer</projectSourceUrl>
