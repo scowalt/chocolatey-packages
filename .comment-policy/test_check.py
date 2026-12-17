@@ -13,6 +13,7 @@ class CommentPolicyTests(unittest.TestCase):
         cases = [
             ("a.py", 'value = "# data"\n# note\n'),
             ("a.ts", 'const value = "// data";\n// note\n'),
+            ("url.ts", 'const url = `https://example.com/${id}`; // note\n'),
             ("a.tsx", 'const value = <div>{"/* data */"}</div>;\n/* note */\n'),
             ("a.fs", 'let value = "// data"\n// note\n'),
             ("a.cs", 'class C { string value = "// data"; /* note */ }'),
